@@ -6,3 +6,5 @@ Welcome to the fuzzy-adventure wiki!
 * First Page
 * Secvond Page
 * Third Page
+
+
